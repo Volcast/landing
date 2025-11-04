@@ -1,0 +1,14 @@
+.btn {
+  color: #ffffff;
+  background-color: #27da51;
+  padding: 15px 25px;
+  border-radius: 50px;
+  font-weight: lighter;
+  opacity: 0.8;
+}
+
+.btn:hover {
+  opacity: 1;
+  text-decoration: none;
+  color: #676767;
+}
